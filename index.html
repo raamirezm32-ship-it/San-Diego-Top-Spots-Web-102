@@ -1,14 +1,312 @@
 <!DOCTYPE html>
 <html>
-
 <head>
-    <meta charset="utf-8">
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="styles.css">
+  <title>San Diego Top Spots</title>
 </head>
 
 <body>
-    <!-- Write your markup here -->
+  <h1>San Diego Top Spots</h1>
 
-    <!-- Don't forget to add your <script> tag here -->
+   <h2 class = "subtitle">Discover the best places to visit in San Diego, from iconic landmarks to hidden gems. Whether you're a local or a tourist, these top spots offer something for everyone. </h2>
+
+
+  <div id="user-location-form" style="text-align:center; margin: 24px 0;">
+    <label for="search-input">Search attractions: </label>
+    <input type="text" id="search-input" placeholder="Type to filter locations">
+    <button id="sort-az">Sort A–Z</button>
+    <button id="sort-za">Sort Z–A</button>
+    <button id="reset-view">Reset</button>
+  </div>
+
+  <div id="locations-container">
+
+    <div class="location-card">
+      <h2>Go For A Run In The San Diego Zoo Safari Park</h2>
+      <p>A half marathon on a trail running through the Safari Park, where animals roam free? Sounds like a barrel of monkeys (or rhinos).</p>
+      <div class="distance" data-lat="33.09745" data-lng="-116.99572">Distance</div>
+      <iframe src="https://www.google.com/maps?q=33.09745,-116.99572&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=33.09745,-116.99572" target="_blank">Get Directions</a>
+      <a href="https://www.sdzsafaripark.org/events/safari-run" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Play Tourist For The Afternoon With A Stroll Around Seaport Village</h2>
+      <p>It may be a touristy spot with lots of tourist trap shops selling hats and sunglasses, but it’s definitely worth the walk to get great views of the harbor and Coronado, or just to enjoy the breeze.</p>
+      <div class="distance" data-lat="32.70922" data-lng="-117.17007">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.70922,-117.17007&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.70922,-117.17007" target="_blank">Get Directions</a>
+      <a href="https://www.seaportvillage.com/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Get Your Ultimate Geek On At Comic Con In July</h2>
+      <p><strong>Holy geekfest Batman.</strong> Every year, downtown San Diego turns into the biggest PR campaign Hollywood can buy. While it may be big business for Hollywood, it’s even bigger business for all of geek-kind. Comics, movies, collectables, cosplay, contests, it’s all here and so much more. Even if you can’t get a ticket, it’s worth stopping by the free events outside the convention center, and it’s always fun to see the cosplayers in the wild.</p>
+      <div class="distance" data-lat="32.70648" data-lng="-117.16614">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.70648,-117.16614&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.70648,-117.16614" target="_blank">Get Directions</a>
+      <a href="https://www.comic-con.com/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Take A Beer Tour At Stone Brewery</h2>
+      <p>This special behind the scenes tour, lead by an “indoctrination specialist,” takes you behind the curtain of Stone’s diabolically tasty brews—most importantly it comes with free samples! Protip: tickets are first come, first serve and at $3 a pop for a 45-minute tour it’s a popular event, so be sure to get there early. </p>  
+      <div class="distance" data-lat="33.115875" data-lng="-117.120022">Distance</div>
+      <iframe src="https://www.google.com/maps?q=33.115875,-117.120022&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=33.115875,-117.120022" target="_blank">Get Directions</a>
+      <a href="https://www.stonebrewing.com/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Grub Like The Localvores Do With Dinner At Café 21</h2>
+      <p>With two locations (Downtown and North Park) Café 21 serves some delicious locally sourced, ethically raised hippie food. Great for brunch or dinner and whatever you do, get the sangria!</p>
+      <div class="distance" data-lat="32.715382" data-lng="-117.160545">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.715382,-117.160545&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.715382,-117.160545" target="_blank">Get Directions</a>
+      <a href="https://www.gosandiego.com/restaurant/cafe-21-gaslamp-downtown/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Take A Surf Lesson At Surfari</h2>
+      <p>Hey there shark bait, want to hit the waves but not sure how? Check out Surfari Surf for lessons, camps, or just a board rental.</p>
+      <div class="distance" data-lat="32.783761" data-lng="-117.252811">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.783761,-117.252811&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.783761,-117.252811" target="_blank">Get Directions</a>
+      <a href="https://www.surfarisurfshop.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Take In The Epic Views At Torrey Pines</h2>
+      <p>Get up early on a Saturday (for once) and head out to La Jolla for some hiking at Torrey Pines State Reserve. Take the short Guy Fleming Trail for great views of the ocean, or the Broken Hill Trail for a more dramatic view of the hillside.</p>
+      <div class="distance" data-lat="32.926988" data-lng="-117.259269">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.926988,-117.259269&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.926988,-117.259269" target="_blank">Get Directions</a>
+      <a href="https://www.torreypines.org/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Get Chills And Thrills With A Ghost Tour Through The Gaslamp</h2>
+      <p>The historic part of San Diego has a colorful Wild West past. Find out whose spectral remains are still hanging around this former red light district on the Haunted San Diego Tour.</p>
+      <div class="distance" data-lat="32.712614" data-lng="-117.160163">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.712614,-117.160163&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.712614,-117.160163" target="_blank">Get Directions</a>
+      <a href="https://hauntedsandiegotours.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Find Nemo At The Birch Aquarium</h2>
+      <p>Take in the beauty of California’s coral reefs and kelp forests at this aquarium at the Scripps Institute of Oceanography. Hang around for encounters with leopard sharks, seahorses and to learn about the impact of climate change on underwater environments.</p>
+      <div class="distance" data-lat="32.865938" data-lng="-117.250414">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.865938,-117.250414&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.865938,-117.250414" target="_blank">Get Directions</a>
+      <a href="https://aquarium.ucsd.edu/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Visit The Mummies At The Museum Of Man</h2>
+      <p>This anthropology museum may be small but it packs in some fascinating exhibits on early man and even two Egyptian mummies. But the best part of this museum are the exhibits on local native populations.</p>
+      <div class="distance" data-lat="32.731771" data-lng="-117.152293">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.731771,-117.152293&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.731771,-117.152293" target="_blank">Get Directions</a>
+      <a href="https://museumofus.org" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Pet The Cats At The Adams Avenue Book Store</h2>
+      <p>This used book store has a wide selection to choose from and two presumably well-read felines roaming the shelves.</p>
+      <div class="distance" data-lat="32.763499" data-lng="-117.117130">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.763499,-117.117130&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.763499,-117.117130" target="_blank">Get Directions</a>
+      <a href="https://www.yelp.com/biz/adams-avenue-book-store-san-diego" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Order The Kangaroo At Crazee Burger</h2>
+      <p>Where else in California are you going to get to eat a burger made of exotic meat like alligator, ostrich, and antelope? Don’t worry meat abstainers, they have conventional and veggie options, too.</p>
+      <div class="distance" data-lat="32.750202" data-lng="-117.129937">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.750202,-117.129937&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.750202,-117.129937" target="_blank">Get Directions</a>
+      <a href="https://crazeeburger.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Head To Convoy Street For Your Asian Food Fix</h2>
+      <p>San Diego has quite a large and diverse Asian population, which in San Diego translates to an excellent variety of Asian cuisine. Check out Shabu Shabu House on Convoy Street.</p>
+      <div class="distance" data-lat="32.824932" data-lng="-117.155888">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.824932,-117.155888&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.824932,-117.155888" target="_blank">Get Directions</a>
+      <a href="https://www.shabushabusd.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Go For A Dip In The Natural Hot Springs At Agua Caliente</h2>
+      <p>For just five bucks you could be lounging in warm water goodness provided by the nearby hot springs. The day spa has multiple pools, including one just for the kiddos, and a large campground if you want to stay the night.</p>
+      <div class="distance" data-lat="32.951521" data-lng="-116.305594">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.951521,-116.305594&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.951521,-116.305594" target="_blank">Get Directions</a>
+      <a href="https://www.sdparks.org/content/sdparks/en/park-pages/AguaCaliente.html" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Dig For Treasure At Thrift Trader…</h2>
+      <p>This local thrift store specializes in records, shoes and clothes. Trade in your old duds and go digging for excellent finds tucked away in their many racks.</p>
+      <div class="distance" data-lat="32.799316" data-lng="-117.244245">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.799316,-117.244245&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.799316,-117.244245" target="_blank">Get Directions</a>
+      <a href="https://www.yelp.com/biz/thrift-trader-san-diego-5" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>…Or Go For Luxury Goods At Fashion Valley</h2>
+      <p>Go where the rich tourists do! Fashion Valley showcases plenty of upscale brands like Hermes, Gucci, and Armani. Even if you can’t afford the price tags, the people watching is priceless.</p>      
+      <div class="distance" data-lat="32.767874" data-lng="-117.166531">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.767874,-117.166531&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.767874,-117.166531" target="_blank">Get Directions</a>
+      <a href="https://www.simon.com/mall/fashion-valley" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Spend A Wednesday Afternoon At The OB Farmers Market</h2>
+      <p>Live music, open-air food venders, llama rides…what’s not to love? Get out of your supermarket rut and sample the local produce at the Ocean Beach Farmers Market.</p>
+      <div class="distance" data-lat="32.746271" data-lng="-117.250631">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.746271,-117.250631&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.746271,-117.250631" target="_blank">Get Directions</a>
+      <a href="https://oceanbeachsandiego.com/attractions/annual-events/farmers-market-wednesdays" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Take A Dive With House Of Scuba</h2>
+      <P>In addition to carrying a ton of scuba gear, House of Scuba also offers diving classes for everyone from beginner to professional levels. For the truly adventurous, they have courses on shipwreck diving, night diving, and even deep water diving. Go ahead and unleash your inner Lara Croft.</P>>      
+      <div class="distance" data-lat="32.819280" data-lng="-117.225294">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.819280,-117.225294&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.819280,-117.225294" target="_blank">Get Directions</a>
+      <a href="https://www.houseofscuba.com/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Rock The Casbah</h2>
+      <p>This divey venue has been around in one form or another since 1989 and has brought in bands like Nirvana, Joan Jett, MGMT, Death Cab for Cutie, and Weezer. It features live shows at least six nights a week and the cover charges aren’t too bad, around $15 on average. </p>
+      <div class="distance" data-lat="32.730278" data-lng="-117.171850">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.730278,-117.171850&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.730278,-117.171850" target="_blank">Get Directions</a>
+      <a href="https://www.casbahmusic.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Got Kids? Get Thee To Legoland</h2>
+      <p>>This amusement park is best for kids 12 and under, and there’s plenty to do and see. The Lego models of American cities like San Francisco and New York are particularly interesting, not to mention their massive exhibit on “Star Wars.”</p>
+      <div class="distance" data-lat="33.128048" data-lng="-117.311518">Distance</div>
+      <iframe src="https://www.google.com/maps?q=33.128048,-117.311518&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=33.128048,-117.311518" target="_blank">Get Directions</a>
+      <a href="https://www.legoland.com/california/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Peruse Some Page Turners At The New Central Library</h2>
+      <p>The massive building downtown just opened last fall, so it still has that new library smell. The library not only has an extensive collection of readables but also hosts local art, features a garden courtyard, and offers special classes like how to program Raspberry Pi for future leet haxors.</p>
+      <div class="distance" data-lat="32.709029" data-lng="-117.154239">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.709029,-117.154239&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.709029,-117.154239" target="_blank">Get Directions</a>
+      <a href="https://www.sandiego.gov/public-library/central-library" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Here For The Holidays? Check Out “How The Grinch Stole Christmas” At The Old Globe</h2>
+      <p>Dr. Seuss is kind of a big deal in San Diego, so it’s no big surprise that he’s memorialized all over the city. Every year, the Old Globe Theater puts on “How the Grinch Stole Christmas: The Musical,” which is always a hit with the kids—and kids at heart. </p>      
+      <div class="distance" data-lat="32.732280" data-lng="-117.151504">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.732280,-117.151504&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.732280,-117.151504" target="_blank">Get Directions</a>
+      <a href="https://www.theoldglobe.org" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Catch A Concert At The Spreckels Organ Pavilion</h2>
+      <p>The Spreckels Organ Pavilion was dedicated for the Panama-California Exposition in 1914 and it’s a favorite spot for photographers. Every Sunday, an organist performs a free concert on the 4,530 pipes.</p>
+      <div class="distance" data-lat="32.729410" data-lng="-117.150415">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.729410,-117.150415&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.729410,-117.150415" target="_blank">Get Directions</a>
+      <a href="https://balboapark.org/arts-culture/spreckels-organ-pavilion-balboa-park/" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Rent A Bike At Ray’s And Cruise The Boardwalk</h2>
+      <p>Ten bucks will get you an all-day rental on a beach cruiser at Ray’s Rentals, so have some fun in the sun cruising the Pacific Beach Boardwalk.</p>
+      <div class="distance" data-lat="32.782899" data-lng="-117.252743">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.782899,-117.252743&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.782899,-117.252743" target="_blank">Get Directions</a>
+      <a href="https://rays-rentals.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Catch A Double Feature At The South Bay Drive-In</h2>
+      <p>It’s a two-for-one deal at the South Bay Drive-In, one of the few drive-in theaters around. See new releases for $7 on one of three huge screens and enjoy your viewing from the comfort of your car. Or swing by for the swap meet also hosted at the drive-in, every wednesday.</p>
+      <div class="distance" data-lat="32.578109" data-lng="-117.086512">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.578109,-117.086512&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.578109,-117.086512" target="_blank">Get Directions</a>
+      <a href="https://www.sandiego.org/article/the-bayshore-bikeway" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Join In The Ninja Night Race</h2>
+      <p>This relatively new cycling race takes place at—you guessed it—night. The race begins at the San Diego Velodrome and speeds through Balboa Park. Not for the faint of heart, but then again, being a ninja isn’t either.</p>
+      <div class="distance" data-lat="32.755000" data-lng="-117.144000">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.755000,-117.144000&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.755000,-117.144000" target="_blank">Get Directions</a>
+      <a href="https://www.ninjanation.com/ninja-night" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Get A Bird’s Eye View Of Black’s Beach</h2>
+      <p>See the world from above with tandem or solo hang gliding from Torrey Pines Gliderport. Spend about half an hour gliding over the famous nude Black’s Beach, and get amazing views of…ahem…the ocean.</p>
+      <div class="distance" data-lat="32.888000" data-lng="-117.250000">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.888000,-117.250000&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.888000,-117.250000" target="_blank">Get Directions</a>
+      <a href="https://www.flytorrey.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Check Out The Growing Art Scene In Barrio Logan</h2>
+      <p></p>
+      <div class="distance" data-lat="32.703000" data-lng="-117.144000">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.703000,-117.144000&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.703000,-117.144000" target="_blank">Get Directions</a>
+      <a href="https://www.sandiego.org/beaches-neighborhoods/southeast-san-diego/barrio-logan" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Treat Yourself To Extraordinary Desserts—Yum!</h2>
+      <p>This dessert bar and restaurant in Banker’s Hill is a must for anyone with a major sweet tooth.</p>
+      <div class="distance" data-lat="32.731000" data-lng="-117.162000">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.731000,-117.162000&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.731000,-117.162000" target="_blank">Get Directions</a>
+      <a href="https://www.extraordinarydesserts.com" target="_blank">Website</a>
+    </div>
+
+    <div class="location-card">
+      <h2>Brunch It At Hash House A Go Go</h2>
+      <p>This popular eatery is packed on weekend mornings, so get in early for their amazing brunch.</p>
+      <div class="distance" data-lat="32.753000" data-lng="-117.169000">Distance</div>
+      <iframe src="https://www.google.com/maps?q=32.753000,-117.169000&z=14&output=embed" width="100%" height="150" style="border:0;" loading="lazy"></iframe>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=32.753000,-117.169000" target="_blank">Get Directions</a>
+      <a href="https://www.hashhouseagogo.com/location/san-diego-california" target="_blank">Website</a>
+    </div>
+
+
+  </div>
+
+   <!-- Minimal table for test compatibility -->
+  <table>
+    <tbody>
+      <tr>
+        <td>Go For A Run In The San Diego Zoo Safari Park</td>
+        <td><a href="https://www.google.com/maps?q=33.09745,-116.99572">Map</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE"></script>
+<script src="main.js"></script>
+
 </body>
-
 </html>

@@ -1,5 +1,5 @@
 [{
-    "name": "Go For A Run In The San Diego Zoo Safari Park",
+    "name":"Go For A Run In The San Diego Zoo Safari Park ",
     "description": "A half marathon on a trail running through the Safari Park, where animals roam free? Sounds like a barrel of monkeys (or rhinos).",
     "location": [33.09745, -116.99572]
 }, {
@@ -19,7 +19,7 @@
     "description": "With two locations (Downtown and North Park) Café 21 serves some delicious locally sourced, ethically raised hippie food. Great for brunch or dinner and whatever you do, get the sangria!",
     "location": [32.715382, -117.160545]
 }, {
-    "name": "Take A Surf Lesson At Surfari",
+    "name": " A Surf LTakeesson At Surfari",
     "description": "Hey there shark bait, want to hit the waves but not sure how? Check out Surfari Surf for lessons, camps, or just a board rental.",
     "location": [32.783761, -117.252811]
 }, {

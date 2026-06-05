@@ -1,0 +1,111 @@
+
+/* ======================================*/
+
+/* Styles for website cards and layout */
+
+/* ======================================*/
+
+#locations-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  justify-content: center;
+  margin: 32px auto;
+  max-width: 1200px;
+}
+
+.location-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+  padding: 24px 20px 18px 20px;
+  margin: 32px auto;
+  width: 80%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+
+.location-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.location-card p {
+  font-size: 1rem;
+  margin: 0 0 12px 0;
+  color: #333;
+}
+
+.location-card .distance {
+  font-size: 0.95rem;
+  color: #607d8b;
+  margin-bottom: 10px;
+}
+
+
+.location-card a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: auto;
+  transition: color 0.2s;
+}
+
+
+.location-card a:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+
+/* heading style */
+.location-card h2 {
+  font-size: 2 rem;
+  margin: 0 0 10px 0;
+  color: #1a237e;
+  text-align: center;
+}
+
+
+
+
+/* ====================================*/
+
+/* Styles for website  */
+
+/* ====================================*/
+
+
+h1 {
+  color: rgb(9, 0, 0); /* Change the text color to white for better visibility */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);   
+  text-align: center;
+  font-size: 3rem;
+}
+
+body {
+  background-image: url("San Diego Skyline.jpg"); /* Replace with your image path */
+  background-repeat: no-repeat; 
+  background-size: cover;      
+  background-position: center; 
+  background-attachment: fixed;
+  color: rgb(16, 15, 15)
+}
+
+.subtitle {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.loccation-card {background: linear-gradient(
+    rgba(0,0,0,0.3),
+    rgba(0,0,0,0.3)
+),
+url("San Diego Skyline.jpg") no-repeat center center fixed;
+}
